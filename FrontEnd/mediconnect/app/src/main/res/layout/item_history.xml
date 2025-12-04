@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="16dp"
+    android:background="@android:color/white"
+    android:layout_margin="8dp"
+    android:elevation="4dp">
+
+    <!-- Date -->
+    <TextView
+        android:id="@+id/donationDate"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="12 March 2025"
+        android:textStyle="bold"
+        android:textSize="16sp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- Donation Type -->
+    <TextView
+        android:id="@+id/donationType"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Blood Donation"
+        app:layout_constraintTop_toBottomOf="@id/donationDate"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="4dp" />
+
+    <!-- Hospital Name -->
+    <TextView
+        android:id="@+id/hospitalName"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Apollo Hospital, Chennai"
+        app:layout_constraintTop_toBottomOf="@id/donationType"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="2dp" />
+
+    <!-- Blood Group -->
+    <TextView
+        android:id="@+id/bloodGroup"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="B+"
+        app:layout_constraintTop_toBottomOf="@id/hospitalName"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="2dp" />
+
+    <!-- Status -->
+    <TextView
+        android:id="@+id/status"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Status: Completed"
+        android:textColor="@android:color/holo_green_dark"
+        app:layout_constraintTop_toBottomOf="@id/bloodGroup"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginTop="6dp"
+        android:layout_marginBottom="8dp" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
